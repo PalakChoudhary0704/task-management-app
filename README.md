@@ -1,0 +1,2 @@
+# task management app 
+A modern Task Management App built using React.js and Vite ⚛️✨  Features: • Add and manage tasks   • Filter tasks (All / Active / Completed)   • Clear completed tasks   • Dark/Light mode toggle   • Real-time task statistics    Tech Stack: React.js • Vite • JavaScript • CSS  Built as a frontend practice project to improve component structure, state management, and UI design skills 💻
